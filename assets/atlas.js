@@ -42,13 +42,15 @@
     if (b.poem) return 'poem';
     return 'future';
   }
+  /* " · Memoir", " · Outside author" … after the author's name */
+  function labelText(label){ return label ? ' · ' + esc(label) : ''; }
   function cardBook(b){
     if (b.books) return {
       title: b.books.map(function(x){return x.title;}).join(' · '),
       author: b.books.map(function(x){return x.author.split(' ').pop();}).join(' · '),
       count: b.books.length
     };
-    return {title: b.book || '', author: b.author || '', count: 1};
+    return {title: b.book || '', author: b.author || '', label: b.label || '', count: 1};
   }
   function findCountry(name){
     for (var i = 0; i < books.length; i++) if (books[i].country === name) return books[i];
@@ -251,7 +253,7 @@
       var cb = cardBook(b);
       var count = cb.count > 1 ? '<span class="ccard-count">' + cb.count + ' books</span>' : '';
       var bookLine = hasBook(b)
-        ? '<div class="ccard-book">' + hl(cb.title) + '</div><div class="ccard-author">' + hl(cb.author) + '</div>'
+        ? '<div class="ccard-book">' + hl(cb.title) + '</div><div class="ccard-author">' + hl(cb.author) + labelText(cb.label) + '</div>'
         : '<div class="ccard-author ccard-unread">Not yet chosen</div>';
       var poem = b.poem
         ? '<div class="ccard-divider"></div><div class="ccard-poem-label">Poem</div>' +
@@ -283,7 +285,7 @@
     var h = '<div class="detail-top"><div>' +
       '<div class="detail-eyebrow">' + esc(REGION_NAMES[b.region] || b.region) + ' · ' + esc(b.country) + '</div>' +
       '<h3 class="detail-title">' + esc(title) + '</h3>' +
-      (!b.books && b.author ? '<div class="detail-author">' + esc(b.author) + '</div>' : '') +
+      (!b.books && b.author ? '<div class="detail-author">' + esc(b.author) + labelText(b.label) + '</div>' : '') +
       '</div><div class="detail-actions">' + shareButton(b.country, 'share-btn-detail') +
       '<button type="button" class="detail-close" data-action="close">✕ Close</button></div></div>';
 
@@ -302,7 +304,7 @@
       b.books.forEach(function(bk){
         h += '<div class="detail-book-block">' +
           '<div class="detail-book-title">' + esc(bk.title) + '</div>' +
-          '<div class="detail-book-author">' + esc(bk.author) + '</div>' +
+          '<div class="detail-book-author">' + esc(bk.author) + labelText(bk.label) + '</div>' +
           (bk.summary ? '<div class="detail-book-review">' + esc(bk.summary) + '</div>' : '') +
           (bk.quotes && bk.quotes.length ? '<div class="detail-book-quotes">' + quotesHtml(bk.quotes, 'detail-book-quote') + '</div>' : '') +
           (bk.link ? '<a href="' + esc(bk.link) + '" class="detail-book-link" target="_blank" rel="noopener">Read full review</a>' : '') +

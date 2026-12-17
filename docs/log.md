@@ -17,3 +17,4 @@ Format: `YYYY-MM-DD | scope | what changed | commit`
 2026-11-11 | docs | finish-plan: added Ndjékéry reach book and broadened course week 3 to Africa's slave trades
 2026-12-16 | books | Poem clips corrected against source posts (12 replaced, 5 trimmed); Zambia title, Botswana poet spelling, 4 poem links, 2 translators. Closed open decisions 3, 4 | 7270973
 2026-12-16 | books | Nigeria: Arrow of God and Americanah now Jack's own review text and links; hid 3 dead review links (Behold the Dreamers, Afterlives, The Promise) until URLs are found. Decision 5 partly closed
+2026-12-16 | site | About exceptions, teaching line and bio; book title "Reading the Continent: A History in Stories"; optional label field; static counts and list (scripts/build-static.js). Dissent Channel moved Sudan → South Sudan (37 unchanged); Tati Loutard credited tr. Jack Kruse

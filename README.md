@@ -28,6 +28,7 @@ assets/
 favicon.svg  robots.txt  sitemap.xml
 CNAME                beyondachebe.com  (do not delete — it holds the custom domain)
 scripts/validate.js  checks books.js for mistakes
+scripts/build-static.js  copies the counts and a plain country list into index.html
 .github/workflows/   runs the checker on every upload
 docs/                audit reports and Claude Project setup text
 CLAUDE.md            standing instructions for Claude when it works on this repo
@@ -64,6 +65,7 @@ Each country is one object. There must be exactly **54**, each country once.
 | `reviewed` | `true` = read; counts toward "Countries read" |
 | `pendingReview` | `true` with `reviewed:true` = read, review not yet written (card shows a green **Read** badge) |
 | `book`, `author` | Single-book countries. `"Future read"` with empty author = nothing chosen yet |
+| `label` | Optional note shown after the author when a book isn't a novel by a national author: `Memoir`, `Essay`, `Outside author`, `Memoir · outside author`. Also works inside `books` |
 | `summary` | **Your review text, copied word for word from the blog.** Never paraphrased, never AI-written |
 | `quotes` | List of quotes from the book |
 | `link` | The blog post for the full review |
