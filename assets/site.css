@@ -157,6 +157,9 @@ button,input,select,textarea{font-family:var(--serif)}
 /* COUNT BADGE on cards */
 .ccard-count{font-size:var(--fs-xs);padding:0 7px;border-radius:8px;background:var(--sand-dark);color:var(--ink-light);border:0.5px solid var(--border);margin-left:6px;vertical-align:middle;white-space:nowrap;font-weight:400}
 
+/* STATIC LIST — plain text in index.html, replaced by the cards when atlas.js runs */
+.static-list{grid-column:1/-1;margin:0;padding-left:1.2rem;line-height:1.7}
+
 /* GRID */
 .country-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-bottom:2rem}
 .ccard{background:white;border:0.5px solid var(--border-lt);border-radius:6px;padding:1rem 1.1rem;cursor:pointer;transition:border-color 0.15s,box-shadow 0.15s;display:flex;flex-direction:column;min-width:0}

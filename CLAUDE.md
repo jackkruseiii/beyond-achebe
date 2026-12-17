@@ -39,7 +39,7 @@ If a task outgrows its category (a quick edit turns into a redesign), stop and t
 
 1. Clone/pull the repo. Edit only `books.js` unless asked otherwise. Make a targeted edit to the one country entry; don't regenerate the file.
 2. Fetch the blog post; copy the review paragraph(s) and quotes exactly.
-3. Run `node scripts/validate.js`. Errors must be zero. Mention any new warnings.
+3. Run `node scripts/validate.js`. Errors must be zero. Mention any new warnings. Then run `node scripts/build-static.js`, which refreshes the plain-text counts and list in `index.html`; commit both files.
 4. If you changed `index.html` or `assets/`, serve the folder (`python3 -m http.server`) and check the page in a headless browser at desktop and 390px widths — no console errors, no horizontal scroll.
 5. Commit with a plain message ("Add Niger: <Title> review"). Push to `main` when Jack says ship it; otherwise open a pull request. If this session can't push, give Jack the single changed file (`books.js`) to upload, and remind him the file name must be exactly `books.js`.
 

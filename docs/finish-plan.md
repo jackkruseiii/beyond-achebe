@@ -98,6 +98,7 @@ Course module: ________
 | 14 | Benin | Doguicimi | Paul Hazoumé | The Viceroy of Ouidah (Chatwin) if not found in 3 weeks | ? | |
 | 15 | South Sudan | Edo's Souls | Stella Gaitano | — | ? | |
 | 16 | Seychelles | Beyond the Horizon | Robert Grandcourt | Echoes from the Oasis (Tirant-Longhurst) | K (owned) | |
+| 17 | Sudan | Not chosen | — | Season of Migration to the North (Tayeb Salih) | ? | Reopened 16 Dec 2026: *The Dissent Channel* moved to South Sudan, which now counts as read. *Edo's Souls* (row 15) is still planned as South Sudan's novel |
 
 Format: K = Kindle, P = print (ordered / in hand). Status: Up next · Reading · Review due · Posted · Done.
 
