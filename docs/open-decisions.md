@@ -7,11 +7,11 @@ Format: `- [ ]` open, `- [x]` resolved (date + what was decided).
 
 ## Visible on the live site
 
-- [ ] 1. **Three dead "Read full review" links.** Cameroon (*Behold the Dreamers*), Tanzania (*Afterlives*), South Africa (*The Promise*) point to old `beyondachebe.com/2021/…` blog paths that 404. **Need:** the current blog URLs for those three posts.
+- [ ] 1. **Three dead "Read full review" links.** Cameroon (*Behold the Dreamers*), Tanzania (*Afterlives*), South Africa (*The Promise*) point to old `beyondachebe.com/2021/…` blog paths that 404. **Need:** the current blog URLs for those three posts. *(2026-12-16: links hidden (`link:""`) until Jack supplies them; not found on either blog by path or search. Old URLs: https://www.beyondachebe.com/2021/11/behold-dreamers-by-imbolo-mbue-cameroon.html · https://www.beyondachebe.com/2023/03/afterlives-tanzania-kindle.html · https://www.beyondachebe.com/2022/01/thepromise.damongalgut.southafrica.booker.html)*
 - [x] 2. 2026-11-09: Mauritius changed to *The Last Brother* (Nathacha Appanah). **Mauritius shows the wrong book.** *The Restraint of Beasts* (Magnus Mills) is a Scottish novel with no Mauritius link. Options: Nathacha Appanah, *The Last Brother*; Ananda Devi, *Eve Out of Her Ruins*.
 - [x] 3. **Somalia poem doesn't match its link.** Card shows K'Naan, "Somalia"; linked post features Abdirashid Omar's "Fatwo". Pick one and confirm the clip text. *(Resolved 2026-12-16: clips replaced from source posts, 7270973)*
 - [x] 4. **Poem clips to verify against the Poet of the Week posts** (may be paraphrased, not quoted): Soyinka "In the Small Hours", Rabearivelo "9", Konie, Chipasula, Dipoko, El Ouazzani, Mattawa, Tati Loutard, Seboni. Algeria's *Kassaman* is usually rendered "We swear by the lightning…", not "We pledge". *(Resolved 2026-12-16: clips replaced from source posts, 7270973)*
-- [ ] 5. **Review text that may not be Jack's.** Nigeria's *Arrow of God* and *Americanah* read like catalogue copy and both link to the Nwaubani post. Ghana's *Transcendent Kingdom* links to the *Homegoing* post. Ethiopia's *Mister Drainpipe* links to the whole 2019 archive. **Need:** the right posts, or mark `pendingReview`.
+- [ ] 5. **Review text that may not be Jack's.** Nigeria's *Arrow of God* and *Americanah* read like catalogue copy and both link to the Nwaubani post. Ghana's *Transcendent Kingdom* links to the *Homegoing* post. Ethiopia's *Mister Drainpipe* links to the whole 2019 archive. **Need:** the right posts, or mark `pendingReview`. *(2026-12-16: Arrow of God and Americanah replaced with Jack's text and links. Still open: Transcendent Kingdom, Mister Drainpipe.)*
 
 ## Content calls
 
