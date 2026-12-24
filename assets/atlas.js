@@ -279,7 +279,7 @@
     if (!b) return;
 
     var title = b.reviewed
-      ? (b.books ? b.books.length + ' books reviewed' : (b.book || ''))
+      ? (b.books ? b.books.length + ' books' : (b.book || ''))
       : (hasBook(b) ? 'On the list: ' + (b.book || '') : 'Not yet chosen');
 
     var h = '<div class="detail-top"><div>' +
@@ -300,14 +300,14 @@
     }
 
     if (b.books && b.books.length){
-      h += '<div class="detail-section-label">Books reviewed</div><div class="detail-books">';
+      h += '<div class="detail-section-label">Books</div><div class="detail-books">';
       b.books.forEach(function(bk){
         h += '<div class="detail-book-block">' +
           '<div class="detail-book-title">' + esc(bk.title) + '</div>' +
           '<div class="detail-book-author">' + esc(bk.author) + labelText(bk.label) + '</div>' +
           (bk.summary ? '<div class="detail-book-review">' + esc(bk.summary) + '</div>' : '') +
           (bk.quotes && bk.quotes.length ? '<div class="detail-book-quotes">' + quotesHtml(bk.quotes, 'detail-book-quote') + '</div>' : '') +
-          (bk.link ? '<a href="' + esc(bk.link) + '" class="detail-book-link" target="_blank" rel="noopener">Read full review</a>' : '') +
+          (bk.link ? '<a href="' + esc(bk.link) + '" class="detail-book-link" target="_blank" rel="noopener">' + esc(bk.linkText || 'Read full review') + '</a>' : '') +
           '</div>';
       });
       h += '</div>';

@@ -35,10 +35,12 @@ function checkLink(link, where) {
   if (!isUrl(link)) return err(`${where}: link is not a URL → ${link}`);
   if (link.startsWith('http://')) warn(`${where}: use https:// → ${link}`);
   if (/beyondachebe\.com\/\d{4}\//.test(link)) warn(`${where}: old blog path on beyondachebe.com — this 404s now that the domain points at GitHub Pages → ${link}`);
+  const page = link.match(/^https:\/\/beyondachebe\.com\/(reviews\/[^?#]+)/);
+  if (page && !fs.existsSync(path.join(__dirname, '..', page[1]))) err(`${where}: review page is missing from this repo → ${page[1]}`);
   if (/blogspot\.com\/\d{4}\/?$/.test(link)) warn(`${where}: links to a whole year's archive, not the review post → ${link}`);
 }
 function trackLink(link, owner) {
-  if (!link || /reading-list/.test(link)) return; // roundup posts legitimately cover several books
+  if (!link || /reading-list|2015readinglist|2013readinglist/.test(link)) return; // roundup posts legitimately cover several books
   const prev = linkHome.get(link);
   if (prev && prev !== owner) warn(`same review link used for "${prev}" and "${owner}" — one of them probably needs its own post → ${link}`);
   else linkHome.set(link, owner);
