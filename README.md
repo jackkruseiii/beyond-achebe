@@ -25,6 +25,8 @@ assets/
   feedback.js        "Suggest a book" form (sends through Web3Forms)
   map.jpg            the future book cover / about-section map
 404.html             friendly page for dead links
+reviews/             full text of reviews first posted on the old Beyond Achebe blog
+2021/ 2022/ 2023/ p/ redirects from old blog addresses, so old links keep working
 favicon.svg  robots.txt  sitemap.xml
 CNAME                beyondachebe.com  (do not delete — it holds the custom domain)
 scripts/validate.js  checks books.js for mistakes
@@ -65,7 +67,8 @@ Each country is one object. There must be exactly **54**, each country once.
 | `reviewed` | `true` = read; counts toward "Countries read" |
 | `pendingReview` | `true` with `reviewed:true` = read, review not yet written (card shows a green **Read** badge) |
 | `book`, `author` | Single-book countries. `"Future read"` with empty author = nothing chosen yet |
-| `label` | Optional note shown after the author when a book isn't a novel by a national author: `Memoir`, `Essay`, `Outside author`, `Memoir · outside author`. Also works inside `books` |
+| `label` | Optional note shown after the author when a book isn't a novel by a national author: `Memoir`, `Essay`, `Outside author`, `Memoir · outside author`. Also works inside `books`. Outside authors carry their nationality: `Outside author (American)` |
+| `linkText` | Optional, inside `books` only: replaces "Read full review" when the link is notes or a reading list |
 | `summary` | **Your review text, copied word for word from the blog.** Never paraphrased, never AI-written |
 | `quotes` | List of quotes from the book |
 | `link` | The blog post for the full review |
