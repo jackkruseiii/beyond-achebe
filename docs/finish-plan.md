@@ -98,7 +98,7 @@ Course module: ________
 | 14 | Benin | Doguicimi | Paul Hazoumé | The Viceroy of Ouidah (Chatwin) if not found in 3 weeks | ? | |
 | 15 | South Sudan | Edo's Souls | Stella Gaitano | — | ? | |
 | 16 | Seychelles | Beyond the Horizon | Robert Grandcourt | Echoes from the Oasis (Tirant-Longhurst) | K (owned) | |
-| 17 | Sudan | What Is the What | Dave Eggers | Season of Migration to the North (Tayeb Salih) | read | Review to dictate. Read in 2011; American author, noted on the site (added 24 Dec 2026) |
+| 17 | Sudan | Not chosen | — | Season of Migration to the North (Tayeb Salih) | ? | Reopened 16 Dec 2026: *The Dissent Channel* moved to South Sudan, which now counts as read. *Edo's Souls* (row 15) is still planned as South Sudan's novel |
 
 Format: K = Kindle, P = print (ordered / in hand). Status: Up next · Reading · Review due · Posted · Done.
 
@@ -167,7 +167,7 @@ Also open: Rwanda has Jack's own "That Spring in 1994"; a Rwandan poet is wanted
 
 ## Progress log (Claude appends one line per finished country)
 
-- 2026-12-24 | Sudan: What Is the What (Dave Eggers, read 2011) added, review pending; 14 more already-read books added to countries already counted | 38/54 read, 21/54 poems
+- 2026-12-24 | 15 already-read books added to countries already counted; What Is the What (Dave Eggers, read 2011) sits under South Sudan, review to dictate | 37/54 read, 21/54 poems
 - 2026-11-11 | Added reach book: Ndjékéry, Il n'y a pas d'arc-en-ciel au paradis (Chad, French); course week 3 broadened to Africa's three slave trades
 - 2026-11-09 | Pick audit: Gambia → Chaff on the Wind (Second Round is set in Sierra Leone); São Tomé → back to Equator (Shepherd's House is set in Portugal); Chaka kept with note. Rule added: verify where a book is set, not just who wrote it
 - 2026-11-09 | Seychelles switched to Beyond the Horizon (Grandcourt), bought on Kindle; Ultimate Tragedy and Weeding the Flowerbeds already owned; 13 others in Amazon cart, not yet bought
