@@ -21,3 +21,4 @@ Format: `YYYY-MM-DD | scope | what changed | commit`
 2026-12-24 | books | Nigeria: added Every Day Is for the Thief (Teju Cole) as fourth book, review text and two quotes from the 2015 kruzoo post; countries read unchanged at 37
 2026-12-24 | books | Nigeria: added The Fishermen (Chigozie Obioma) as fifth book, review text and two quotes from the 2015 kruzoo post; countries read unchanged at 37
 2026-12-24 | books+site | Added 15 already-read books (countries read unchanged at 37; What Is the What under South Sudan, review pending); nationality in outside-author labels; six full reviews hosted in reviews/ with redirects from old blog addresses; Gunny Sack and Mister Drainpipe links fixed
+2026-12-25 | books | Kenya: added It Happened on the Way to War (Rye Barcott, read 2011) as third book, text from the 2012 starter Africa list; countries read unchanged at 37
